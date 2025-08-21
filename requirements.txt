@@ -1,0 +1,32 @@
+JayDeBeApi
+pymssql
+xmltodict
+unidecode
+cx_Oracle
+pandas
+pyarrow
+backoff
+fs
+openpyxl
+pdfkit
+custom-airflow-plugins
+zeep
+firebase-admin
+networkx
+python-gitlab
+pytz
+msal
+duckdb
+Office365-REST-Python-Client==2.5.11
+flask-appbuilder
+
+# Providers (compatíveis com AF 3.0.x; ajuste se necessário)
+apache-airflow-providers-google
+apache-airflow-providers-microsoft-mssql
+apache-airflow-providers-http
+apache-airflow-providers-microsoft-azure
+apache-airflow-microsoft-fabric-plugin
+apache-airflow-providers-fab
+
+# Caso precise travar google-auth antigo (atenção a conflitos)
+# google-auth==1.0.1
